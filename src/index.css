@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Thêm chút style nền cho đẹp */
+body {
+  background-color: #f3f4f6;
+}
