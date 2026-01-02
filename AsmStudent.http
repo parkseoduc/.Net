@@ -1,0 +1,6 @@
+@AsmStudent_HostAddress = http://localhost:5016
+
+GET {{AsmStudent_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
